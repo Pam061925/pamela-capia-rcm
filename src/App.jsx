@@ -39,7 +39,7 @@ const PROFILE = {
   email: 'pamelacapia@gmail.com',
   phone: '+63 926 322 3580',
   phoneRaw: '+639263223580',
-  portraitSrc: '/pamela-portrait.png', // Place her updated emerald-backdrop portrait inside /public/pamela-portrait.png
+  portraitSrc: '/pamela-portrait.jpg', // Place her updated emerald-backdrop portrait inside /public/pamela-portrait.png
   web3FormsKey: 'REPLACE_WITH_PAMELA_WEB3FORMS_KEY', // Get free key at web3forms.com using pamelacapia@gmail.com
   zoomLink: 'https://zoom.us/j/REPLACE_WITH_HER_MEETING_ID',
   zoomId: 'REPLACE WITH HER MEETING ID'

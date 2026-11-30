@@ -444,128 +444,139 @@ export default function App() {
       </header>
 
       {/* =========================================================
-          HERO SECTION (EXACTLY MODELED AFTER YOUR PORTFOLIO LAYOUT)
+          HERO SECTION (FULL-VIEWPORT RIGHT-ANCHORED PORTRAIT LIKE YOURS)
          ========================================================= */}
-      <section className="relative overflow-hidden pt-10 pb-14 lg:pt-16 lg:pb-20 bg-gradient-to-br from-[#050505] via-[#0B0905] to-[#1A1306]">
-        {/* Subtle Warm Gold Ambient Light on Right Portrait Side */}
-        <div className="pointer-events-none absolute top-0 right-0 w-[520px] h-[520px] rounded-full bg-amber-500/15 blur-3xl" />
+      <section className="relative overflow-hidden min-h-[calc(100vh-4rem)] flex items-center pt-10 pb-12 lg:py-0 bg-gradient-to-r from-[#050505] via-[#0B0905] to-[#1A1306]">
+        {/* Warm Studio Backlight Behind Portrait */}
+        <div className="pointer-events-none absolute top-1/2 right-[5%] -translate-y-1/2 w-[650px] h-[650px] rounded-full bg-amber-500/20 blur-[130px]" />
         <div className="pointer-events-none absolute bottom-0 left-10 w-80 h-80 rounded-full bg-amber-600/10 blur-3xl" />
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid lg:grid-cols-12 gap-8 lg:gap-6 items-center">
-            {/* Left Column: Executive Typography + Typing Line + Pills + CTAs + 4 Metric Cards */}
-            <div className="lg:col-span-7 space-y-5">
-              {/* Eyebrow Status Line */}
-              <div className="flex items-center gap-2 text-[11px] font-mono tracking-[0.2em] uppercase text-zinc-400">
-                <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
-                PAMELA CAPIA • RCM BILLING SPECIALIST & MEDICAL VA • EST / PST
-              </div>
+        {/* Full-Height Right-Anchored Portrait (Matches Your Portfolio Scale & Seamless Edge) */}
+        <div className="hidden lg:block pointer-events-none absolute inset-y-0 right-0 w-[52%] z-0">
+          <img
+            src={PROFILE.portraitSrc}
+            alt="Pamela Capia — Medical Virtual Assistant & RCM Billing Specialist"
+            className="w-full h-full object-cover object-[center_12%] mix-blend-lighten"
+            style={{
+              maskImage:
+                'radial-gradient(ellipse 76% 86% at 58% 48%, black 48%, transparent 92%)',
+              WebkitMaskImage:
+                'radial-gradient(ellipse 76% 86% at 58% 48%, black 48%, transparent 92%)'
+            }}
+          />
+        </div>
 
-              {/* Bold + Italic Serif Contrast Headline (Matching Your Hero) */}
-              <h1 className="text-4xl sm:text-5xl lg:text-[58px] font-extrabold tracking-tight text-white leading-[1.06]">
-                Optimizing{' '}
-                <span className="font-serif italic font-normal text-amber-300">
-                  revenue
-                </span>
-                <span className="block font-serif italic font-normal text-amber-300">
-                  cycles
-                </span>
-                <span className="block">that perform.</span>
-              </h1>
+        {/* Left Content Container */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+          <div className="lg:w-[58%] space-y-5 lg:py-14">
+            {/* Eyebrow Status Line */}
+            <div className="flex items-center gap-2 text-[11px] font-mono tracking-[0.2em] uppercase text-zinc-400">
+              <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
+              PAMELA CAPIA • RCM BILLING SPECIALIST & MEDICAL VA • EST / PST
+            </div>
 
-              {/* Typewriter Role Line */}
-              <div className="font-mono text-xs sm:text-sm text-amber-400 h-6 flex items-center">
-                <span className="mr-2 text-amber-500">&gt;</span>
-                <span>{typedText}</span>
-                <span className="ml-0.5 inline-block w-1.5 h-4 bg-amber-400 animate-pulse" />
-              </div>
+            {/* Bold + Italic Serif Contrast Headline */}
+            <h1 className="text-4xl sm:text-5xl lg:text-[62px] font-extrabold tracking-tight text-white leading-[1.04]">
+              Optimizing{' '}
+              <span className="font-serif italic font-normal text-amber-300">
+                revenue
+              </span>
+              <span className="block font-serif italic font-normal text-amber-300">
+                cycles
+              </span>
+              <span className="block">that perform.</span>
+            </h1>
 
-              {/* Concise Executive Bio */}
-              <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-xl">
-                I’m <span className="text-white font-semibold">Pamela Capia</span>—a seasoned healthcare operations specialist since{' '}
-                <span className="text-amber-300 font-semibold">2012 with 14+ solid years</span>{' '}
-                across US Health Insurance, Pharmacy Benefit Management (Optum), and Clinical Medical Billing. I deliver end-to-end ownership across{' '}
-                <span className="text-white font-medium">
-                  Prior Authorizations, Eligibility Verification, Clean Claim Submission, CARC Denial Disputes, and Payspan ERA Payment Posting
-                </span>
-                .
-              </p>
+            {/* Typewriter Role Line */}
+            <div className="font-mono text-xs sm:text-sm text-amber-400 h-6 flex items-center">
+              <span className="mr-2 text-amber-500">&gt;</span>
+              <span>{typedText}</span>
+              <span className="ml-0.5 inline-block w-1.5 h-4 bg-amber-400 animate-pulse" />
+            </div>
 
-              {/* Compact Software & Payer Pills (Matching Your Hero Badge Grid) */}
-              <div className="flex flex-wrap gap-2 max-w-xl pt-1">
-                {HERO_PILLS.map((pill) => (
-                  <span
-                    key={pill}
-                    className="px-2.5 py-1 rounded-md bg-zinc-900/90 border border-zinc-800 text-[11px] font-mono text-zinc-300 hover:border-amber-400/50 hover:text-amber-200 transition"
-                  >
-                    {pill}
-                  </span>
-                ))}
-              </div>
+            {/* Concise Executive Bio */}
+            <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-xl">
+              I’m <span className="text-white font-semibold">Pamela Capia</span>—a seasoned healthcare operations specialist since{' '}
+              <span className="text-amber-300 font-semibold">2012 with 14+ solid years</span>{' '}
+              across US Health Insurance, Pharmacy Benefit Management (Optum), and Clinical Medical Billing. I deliver end-to-end ownership across{' '}
+              <span className="text-white font-medium">
+                Prior Authorizations, Eligibility Verification, Clean Claim Submission, CARC Denial Disputes, and Payspan ERA Payment Posting
+              </span>
+              .
+            </p>
 
-              {/* Dual Pill-Shaped CTA Buttons */}
-              <div className="flex flex-wrap items-center gap-3.5 pt-2">
-                <button
-                  onClick={() => setBookingOpen(true)}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-black font-bold text-xs sm:text-sm shadow-lg shadow-amber-500/20 transition cursor-pointer"
+            {/* Compact Software & Payer Pills */}
+            <div className="flex flex-wrap gap-2 max-w-xl pt-1">
+              {HERO_PILLS.map((pill) => (
+                <span
+                  key={pill}
+                  className="px-2.5 py-1 rounded-md bg-zinc-900/90 border border-zinc-800 text-[11px] font-mono text-zinc-300 hover:border-amber-400/50 hover:text-amber-200 transition"
                 >
-                  <Calendar className="w-4 h-4" />
-                  Book Discovery Call
-                  <ArrowRight className="w-4 h-4" />
-                </button>
-                <button
-                  onClick={() => setResumeOpen(true)}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-zinc-700 bg-zinc-900/80 hover:border-amber-400/50 text-zinc-200 font-semibold text-xs sm:text-sm transition cursor-pointer"
-                >
-                  <FileCheck2 className="w-4 h-4 text-amber-400" />
-                  View / Save Resume (5 Certs)
-                </button>
-              </div>
+                  {pill}
+                </span>
+              ))}
+            </div>
 
-              {/* 4 Bottom Metric Cards (Matching Your Bottom 4 Stat Boxes) */}
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 max-w-xl">
-                <div className="rounded-xl border border-zinc-800/90 bg-zinc-950/70 px-3.5 py-3">
-                  <div className="text-lg sm:text-xl font-bold text-amber-300">Since 2012</div>
-                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-400 mt-0.5">
-                    US Healthcare
-                  </div>
+            {/* Dual Pill-Shaped CTA Buttons */}
+            <div className="flex flex-wrap items-center gap-3.5 pt-2">
+              <button
+                onClick={() => setBookingOpen(true)}
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-black font-bold text-xs sm:text-sm shadow-lg shadow-amber-500/25 transition cursor-pointer"
+              >
+                <Calendar className="w-4 h-4" />
+                Book Discovery Call
+                <ArrowRight className="w-4 h-4" />
+              </button>
+              <button
+                onClick={() => setResumeOpen(true)}
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-zinc-700 bg-zinc-900/80 hover:border-amber-400/50 text-zinc-200 font-semibold text-xs sm:text-sm transition cursor-pointer"
+              >
+                <FileCheck2 className="w-4 h-4 text-amber-400" />
+                View / Save Resume (5 Certs)
+              </button>
+            </div>
+
+            {/* 4 Bottom Metric Cards */}
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 max-w-xl">
+              <div className="rounded-xl border border-zinc-800/90 bg-zinc-950/75 px-3.5 py-3">
+                <div className="text-lg sm:text-xl font-bold text-amber-300">Since 2012</div>
+                <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-400 mt-0.5">
+                  US Healthcare
                 </div>
-                <div className="rounded-xl border border-zinc-800/90 bg-zinc-950/70 px-3.5 py-3">
-                  <div className="text-lg sm:text-xl font-bold text-amber-300">14+ Yrs</div>
-                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-400 mt-0.5">
-                    Payer & Billing
-                  </div>
+              </div>
+              <div className="rounded-xl border border-zinc-800/90 bg-zinc-950/75 px-3.5 py-3">
+                <div className="text-lg sm:text-xl font-bold text-amber-300">14+ Yrs</div>
+                <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-400 mt-0.5">
+                  Payer & Billing
                 </div>
-                <div className="rounded-xl border border-zinc-800/90 bg-zinc-950/70 px-3.5 py-3">
-                  <div className="text-lg sm:text-xl font-bold text-amber-300">5 Certs</div>
-                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-400 mt-0.5">
-                    NDIS & Optum
-                  </div>
+              </div>
+              <div className="rounded-xl border border-zinc-800/90 bg-zinc-950/75 px-3.5 py-3">
+                <div className="text-lg sm:text-xl font-bold text-amber-300">5 Certs</div>
+                <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-400 mt-0.5">
+                  NDIS & Optum
                 </div>
-                <div className="rounded-xl border border-zinc-800/90 bg-zinc-950/70 px-3.5 py-3">
-                  <div className="text-lg sm:text-xl font-bold text-amber-300">98.4%</div>
-                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-400 mt-0.5">
-                    Clean Claims
-                  </div>
+              </div>
+              <div className="rounded-xl border border-zinc-800/90 bg-zinc-950/75 px-3.5 py-3">
+                <div className="text-lg sm:text-xl font-bold text-amber-300">98.4%</div>
+                <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-400 mt-0.5">
+                  Clean Claims
                 </div>
               </div>
             </div>
 
-            {/* Right Column: Frameless Seamless Half-Body Portrait (Matching Your Hero) */}
-            <div className="lg:col-span-5 relative flex justify-center lg:justify-end self-end">
-              <div className="relative w-full max-w-md lg:max-w-none">
-                <img
-                  src={PROFILE.portraitSrc}
-                  alt="Pamela Capia — Medical Virtual Assistant & RCM Billing Specialist"
-                  className="w-full h-auto max-h-[540px] object-contain object-bottom mx-auto drop-shadow-[0_20px_45px_rgba(245,158,11,0.18)]"
-                  style={{
-                    maskImage:
-                      'linear-gradient(to bottom, black 82%, transparent 100%)',
-                    WebkitMaskImage:
-                      'linear-gradient(to bottom, black 82%, transparent 100%)'
-                  }}
-                />
-              </div>
+            {/* Mobile Portrait Fallback */}
+            <div className="lg:hidden pt-6">
+              <img
+                src={PROFILE.portraitSrc}
+                alt="Pamela Capia — Medical Virtual Assistant & RCM Billing Specialist"
+                className="w-full max-w-md mx-auto h-[460px] object-cover object-top mix-blend-lighten"
+                style={{
+                  maskImage:
+                    'radial-gradient(ellipse 80% 85% at 50% 45%, black 50%, transparent 94%)',
+                  WebkitMaskImage:
+                    'radial-gradient(ellipse 80% 85% at 50% 45%, black 50%, transparent 94%)'
+                }}
+              />
             </div>
           </div>
         </div>

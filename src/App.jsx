@@ -39,7 +39,7 @@ const PROFILE = {
   email: 'pamelacapia@gmail.com',
   phone: '+63 926 322 3580',
   phoneRaw: '+639263223580',
-  portraitSrc: '/pamela-portrait.png', // Place her portrait inside /public/pamela-portrait.png
+  portraitSrc: '/pamela-portrait.png', // Place her updated emerald-backdrop portrait inside /public/pamela-portrait.png
   web3FormsKey: 'REPLACE_WITH_PAMELA_WEB3FORMS_KEY', // Get free key at web3forms.com using pamelacapia@gmail.com
   zoomLink: 'https://zoom.us/j/REPLACE_WITH_HER_MEETING_ID',
   zoomId: 'REPLACE WITH HER MEETING ID'
@@ -335,7 +335,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#030A07] text-slate-100 font-sans selection:bg-emerald-500/30 selection:text-emerald-200">
+    <div className="min-h-screen bg-[#030A07] text-slate-100 font-sans selection:bg-emerald-500/30 selection:text-amber-200">
       {/* CUSTOM MARQUEE KEYFRAMES */}
       <style>{`
         @keyframes marquee {
@@ -353,19 +353,19 @@ export default function App() {
       `}</style>
 
       {/* =========================================================
-          TOP NAVIGATION BAR (FOREST OBSIDIAN & EMERALD GLASS)
+          TOP NAVIGATION BAR (FOREST OBSIDIAN, EMERALD & CHAMPAGNE)
          ========================================================= */}
       <header className="sticky top-0 z-40 border-b border-emerald-900/40 bg-[#030A07]/90 backdrop-blur-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <a href="#" className="flex items-center gap-3 group">
-            <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center font-bold text-white shadow-lg shadow-emerald-950/60 group-hover:scale-105 transition">
+            <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-emerald-500 via-emerald-600 to-amber-500/80 flex items-center justify-center font-bold text-white shadow-lg shadow-emerald-950/60 group-hover:scale-105 transition">
               {PROFILE.initials}
             </div>
             <div>
               <span className="font-bold tracking-tight text-white text-base block leading-none">
                 {PROFILE.handle}
               </span>
-              <span className="text-[11px] font-mono text-emerald-400 tracking-wider uppercase">
+              <span className="text-[11px] font-mono text-amber-300/90 tracking-wider uppercase">
                 US Healthcare RCM & VA
               </span>
             </div>
@@ -389,16 +389,16 @@ export default function App() {
           <div className="flex items-center gap-3">
             <button
               onClick={() => setResumeOpen(true)}
-              className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-emerald-800/60 bg-emerald-950/40 text-xs font-medium text-emerald-200 hover:bg-emerald-900/50 transition cursor-pointer"
+              className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-amber-400/30 bg-emerald-950/40 text-xs font-medium text-amber-200 hover:bg-emerald-900/50 transition cursor-pointer"
             >
-              <FileCheck2 className="w-3.5 h-3.5 text-emerald-400" />
+              <FileCheck2 className="w-3.5 h-3.5 text-amber-300" />
               Resume & Credentials
             </button>
             <button
               onClick={() => setBookingOpen(true)}
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white shadow-lg shadow-emerald-950/70 transition cursor-pointer"
             >
-              <Calendar className="w-3.5 h-3.5" />
+              <Calendar className="w-3.5 h-3.5 text-amber-200" />
               Book Discovery Call
             </button>
           </div>
@@ -406,37 +406,43 @@ export default function App() {
       </header>
 
       {/* =========================================================
-          HERO SECTION (SINGLE EXECUTIVE INTRO + STUDIO PORTRAIT)
+          HERO SECTION (CLINICAL EMERALD + WARM GOLD ACCENTS)
          ========================================================= */}
       <section className="relative overflow-hidden pt-12 pb-16 lg:pt-20 lg:pb-24">
-        {/* Ambient Emerald & Sage Glows */}
+        {/* Ambient Emerald & Champagne Glows */}
         <div className="pointer-events-none absolute -top-24 left-1/4 w-96 h-96 rounded-full bg-emerald-600/15 blur-3xl" />
-        <div className="pointer-events-none absolute top-40 right-10 w-80 h-80 rounded-full bg-teal-500/10 blur-3xl" />
+        <div className="pointer-events-none absolute top-40 right-10 w-80 h-80 rounded-full bg-amber-400/10 blur-3xl" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             {/* Left Executive Narrative */}
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-emerald-700/50 bg-emerald-950/60 text-emerald-300 text-xs font-mono">
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-amber-400/35 bg-emerald-950/70 text-amber-200 text-xs font-mono shadow-sm">
+                <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
                 AVAILABLE FOR FULL-TIME US HEALTHCARE / RCM ROLES
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1]">
                 {PROFILE.fullName}
-                <span className="block text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-lime-300 mt-1 text-3xl sm:text-4xl lg:text-5xl">
+                <span className="block text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-200 mt-1 text-3xl sm:text-4xl lg:text-5xl">
                   Medical Virtual Assistant & RCM Billing Specialist
                 </span>
               </h1>
 
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
                 Healthcare revenue cycle and payer-operations specialist with{' '}
-                <span className="text-emerald-300 font-semibold">14+ years of US health insurance & clinical billing experience</span>{' '}
+                <span className="text-amber-300 font-semibold">
+                  14+ years of US health insurance & clinical billing experience
+                </span>{' '}
                 (since 2012). Proven track record supporting physicians, pharmacists, and patients across{' '}
                 <span className="text-white font-medium">
                   Prior Authorizations, Clean Claim Submission, Denial Disputes, Payment Posting, and Pharmacy Benefit Adjudication
                 </span>{' '}
-                using <span className="text-emerald-300">eClinicalWorks, Availity, Evernorth, NaviNet, and Payspan</span>.
+                using{' '}
+                <span className="text-emerald-300 font-medium">
+                  eClinicalWorks, Availity, Evernorth, NaviNet, and Payspan
+                </span>
+                .
               </p>
 
               {/* Action Buttons */}
@@ -445,23 +451,23 @@ export default function App() {
                   onClick={() => setBookingOpen(true)}
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm shadow-xl shadow-emerald-950/80 transition cursor-pointer"
                 >
-                  <Calendar className="w-4 h-4" />
+                  <Calendar className="w-4 h-4 text-amber-200" />
                   Schedule Interview / Discovery Call
                   <ArrowUpRight className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => setResumeOpen(true)}
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl border border-emerald-800/70 bg-[#07150F] hover:bg-emerald-950/70 text-emerald-200 font-semibold text-sm transition cursor-pointer"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl border border-amber-400/35 bg-[#07150F] hover:bg-emerald-950/70 text-amber-200 font-semibold text-sm transition cursor-pointer"
                 >
-                  <FileCheck2 className="w-4 h-4 text-emerald-400" />
-                  View Full CV & Certifications
+                  <FileCheck2 className="w-4 h-4 text-amber-300" />
+                  View Full CV & 5 Certifications
                 </button>
               </div>
 
               {/* Key Metric Strip */}
-              <div className="grid grid-cols-3 gap-4 pt-6 border-t border-emerald-900/40 max-w-xl">
+              <div className="grid grid-cols-3 gap-4 pt-6 border-t border-emerald-900/50 max-w-xl">
                 <div>
-                  <div className="text-2xl sm:text-3xl font-bold text-white">14+ Yrs</div>
+                  <div className="text-2xl sm:text-3xl font-bold text-amber-300">14+ Yrs</div>
                   <div className="text-xs text-emerald-300/80 font-mono mt-0.5">
                     US Healthcare & Payer Ops
                   </div>
@@ -474,7 +480,7 @@ export default function App() {
                 </div>
                 <div>
                   <div className="text-2xl sm:text-3xl font-bold text-white">Optum</div>
-                  <div className="text-xs text-emerald-300/80 font-mono mt-0.5">
+                  <div className="text-xs text-amber-300/85 font-mono mt-0.5">
                     PBM & Agent Trainer Alumni
                   </div>
                 </div>
@@ -484,9 +490,9 @@ export default function App() {
             {/* Right Framed Studio Portrait Card */}
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative w-full max-w-sm">
-                <div className="absolute -inset-1 rounded-2xl bg-gradient-to-tr from-emerald-500/40 via-teal-500/20 to-lime-400/30 blur-lg" />
-                <div className="relative rounded-2xl border border-emerald-800/60 bg-gradient-to-b from-[#0A1D15] to-[#040D09] p-4 shadow-2xl">
-                  <div className="aspect-[4/5] w-full overflow-hidden rounded-xl bg-gradient-to-b from-emerald-900/30 to-[#05110C] border border-emerald-800/40 flex items-end justify-center">
+                <div className="absolute -inset-1 rounded-2xl bg-gradient-to-tr from-emerald-500/45 via-teal-500/20 to-amber-300/35 blur-lg" />
+                <div className="relative rounded-2xl border border-emerald-700/60 bg-gradient-to-b from-[#0A1D15] to-[#040D09] p-4 shadow-2xl">
+                  <div className="aspect-[4/5] w-full overflow-hidden rounded-xl bg-gradient-to-b from-[#0C2E20] to-[#061A11] border border-emerald-800/50 flex items-end justify-center">
                     <img
                       src={PROFILE.portraitSrc}
                       alt="Pamela Capia — Medical Virtual Assistant & RCM Billing Specialist"
@@ -502,8 +508,8 @@ export default function App() {
                         eCW • Availity • Evernorth • Payspan
                       </p>
                     </div>
-                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-emerald-500/15 border border-emerald-500/30 text-[11px] font-semibold text-emerald-300">
-                      <ShieldCheck className="w-3.5 h-3.5" />
+                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-amber-400/15 border border-amber-400/40 text-[11px] font-semibold text-amber-200">
+                      <ShieldCheck className="w-3.5 h-3.5 text-amber-300" />
                       HIPAA Ready
                     </span>
                   </div>
@@ -515,7 +521,7 @@ export default function App() {
       </section>
 
       {/* =========================================================
-          SEAMLESS PAYER & PORTAL MARQUEE TICKER (EMERALD STYLED)
+          SEAMLESS PAYER & PORTAL MARQUEE TICKER
          ========================================================= */}
       <div className="relative border-y border-emerald-900/50 bg-[#05120C] py-3.5 overflow-hidden">
         <div className="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-28 bg-gradient-to-r from-[#030A07] to-transparent z-10" />
@@ -523,10 +529,10 @@ export default function App() {
         <div className="animate-marquee flex items-center gap-8">
           {[...MARQUEE_ITEMS, ...MARQUEE_ITEMS].map((item, index) => (
             <div key={`${item}-${index}`} className="flex items-center gap-8 shrink-0">
-              <span className="text-xs font-mono tracking-widest text-slate-300 hover:text-emerald-400 transition">
+              <span className="text-xs font-mono tracking-widest text-slate-300 hover:text-amber-300 transition">
                 {item}
               </span>
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400/80" />
+              <span className="w-1.5 h-1.5 rounded-full bg-amber-400/80" />
             </div>
           ))}
         </div>
@@ -537,7 +543,7 @@ export default function App() {
          ========================================================= */}
       <section id="workflows" className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-10">
-          <span className="text-xs font-mono uppercase tracking-widest text-emerald-400">
+          <span className="text-xs font-mono uppercase tracking-widest text-amber-300">
             CORE REVENUE CYCLE CAPABILITIES
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-white mt-2">
@@ -559,11 +565,11 @@ export default function App() {
                 onClick={() => setActiveLob(lob.id)}
                 className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border transition cursor-pointer ${
                   isActive
-                    ? 'bg-emerald-600 border-emerald-400 text-white shadow-lg shadow-emerald-950/70'
+                    ? 'bg-emerald-600 border-amber-300/60 text-white shadow-lg shadow-emerald-950/70'
                     : 'bg-[#07140E] border-emerald-900/50 text-slate-300 hover:border-emerald-700 hover:text-white'
                 }`}
               >
-                <Icon className="w-4 h-4" />
+                <Icon className={`w-4 h-4 ${isActive ? 'text-amber-200' : 'text-emerald-400'}`} />
                 {lob.label}
               </button>
             );
@@ -574,7 +580,7 @@ export default function App() {
         <div className="rounded-2xl border border-emerald-800/50 bg-gradient-to-br from-[#081911] to-[#040D09] p-6 sm:p-8 shadow-xl">
           <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-emerald-900/40">
             <div>
-              <span className="inline-block px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 mb-2">
+              <span className="inline-block px-3 py-1 rounded-full text-xs font-mono bg-amber-400/15 text-amber-200 border border-amber-400/35 mb-2">
                 {selectedLob.badge}
               </span>
               <h3 className="text-2xl font-bold text-white">{selectedLob.label}</h3>
@@ -620,7 +626,7 @@ export default function App() {
           {/* Interactive CARC Denial Engine */}
           <div>
             <div className="max-w-3xl mb-8">
-              <span className="text-xs font-mono uppercase tracking-widest text-emerald-400">
+              <span className="text-xs font-mono uppercase tracking-widest text-amber-300">
                 DENIAL MANAGEMENT & APPEALS
               </span>
               <h2 className="text-3xl font-bold text-white mt-2">
@@ -641,12 +647,12 @@ export default function App() {
                       onClick={() => setActiveCarc(item)}
                       className={`w-full text-left p-4 rounded-xl border transition cursor-pointer ${
                         active
-                          ? 'bg-emerald-950/80 border-emerald-500 shadow-lg shadow-emerald-950/60'
+                          ? 'bg-emerald-950/80 border-amber-400/60 shadow-lg shadow-emerald-950/60'
                           : 'bg-[#07160F] border-emerald-900/40 hover:border-emerald-700'
                       }`}
                     >
                       <div className="flex items-center justify-between">
-                        <span className="font-mono text-sm font-bold text-emerald-400">
+                        <span className="font-mono text-sm font-bold text-amber-300">
                           {item.code}
                         </span>
                         <span className="text-[11px] font-mono text-slate-400">
@@ -670,7 +676,7 @@ export default function App() {
                         {activeCarc.code} — {activeCarc.title}
                       </h3>
                     </div>
-                    <span className="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-xs font-mono text-emerald-300">
+                    <span className="px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/35 text-xs font-mono text-amber-200">
                       SLA: {activeCarc.turnaround}
                     </span>
                   </div>
@@ -686,7 +692,7 @@ export default function App() {
 
                   <div className="p-4 rounded-xl bg-emerald-950/60 border border-emerald-700/40">
                     <h4 className="text-xs font-mono uppercase tracking-wider text-emerald-300 flex items-center gap-1.5">
-                      <CheckCircle2 className="w-4 h-4" />
+                      <CheckCircle2 className="w-4 h-4 text-amber-300" />
                       Pamela’s Resolution Protocol
                     </h4>
                     <p className="text-sm text-white mt-2 leading-relaxed">
@@ -702,14 +708,14 @@ export default function App() {
           <div>
             <div className="flex flex-wrap items-end justify-between gap-4 mb-6">
               <div>
-                <span className="text-xs font-mono uppercase tracking-widest text-emerald-400">
+                <span className="text-xs font-mono uppercase tracking-widest text-amber-300">
                   REMITTANCE & CASH POSTING
                 </span>
                 <h3 className="text-2xl font-bold text-white mt-1">
                   Sample ERA / Payspan Reconciliation Ledger
                 </h3>
               </div>
-              <span className="text-xs font-mono text-emerald-300 bg-emerald-950/80 border border-emerald-800/60 px-3 py-1.5 rounded-lg">
+              <span className="text-xs font-mono text-amber-200 bg-emerald-950/80 border border-amber-400/35 px-3 py-1.5 rounded-lg">
                 100% Line-Item EOB Accuracy
               </span>
             </div>
@@ -730,7 +736,7 @@ export default function App() {
                 <tbody className="divide-y divide-emerald-900/30 text-sm">
                   {POSTING_LEDGER.map((row) => (
                     <tr key={row.claimId} className="hover:bg-emerald-950/30 transition">
-                      <td className="py-3.5 px-4 font-mono text-emerald-300">{row.claimId}</td>
+                      <td className="py-3.5 px-4 font-mono text-amber-300">{row.claimId}</td>
                       <td className="py-3.5 px-4 text-white font-medium">{row.payer}</td>
                       <td className="py-3.5 px-4 text-slate-300">{row.ehr}</td>
                       <td className="py-3.5 px-4 text-slate-300 font-mono">{row.billed}</td>
@@ -740,7 +746,7 @@ export default function App() {
                       </td>
                       <td className="py-3.5 px-4">
                         <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
-                          <Check className="w-3.5 h-3.5" />
+                          <Check className="w-3.5 h-3.5 text-amber-300" />
                           {row.status}
                         </span>
                       </td>
@@ -754,14 +760,14 @@ export default function App() {
       </section>
 
       {/* =========================================================
-          SECTION 4: CAREER TIMELINE & CREDENTIALS (FROM RESUME)
+          SECTION 4: CAREER TIMELINE & 5 CERTIFICATIONS
          ========================================================= */}
       <section id="experience" className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-12 gap-12">
           {/* Left Career Progression */}
           <div className="lg:col-span-7 space-y-8">
             <div>
-              <span className="text-xs font-mono uppercase tracking-widest text-emerald-400">
+              <span className="text-xs font-mono uppercase tracking-widest text-amber-300">
                 PROVEN TRACK RECORD (2012 – 2026)
               </span>
               <h2 className="text-3xl font-bold text-white mt-2">
@@ -775,10 +781,10 @@ export default function App() {
                   key={idx}
                   className="relative rounded-2xl border border-emerald-900/50 bg-[#07150E] p-6"
                 >
-                  <span className="absolute -left-[33px] top-6 w-4 h-4 rounded-full bg-emerald-500 border-4 border-[#030A07]" />
-                  <span className="text-xs font-mono text-emerald-400">{exp.period}</span>
+                  <span className="absolute -left-[33px] top-6 w-4 h-4 rounded-full bg-amber-400 border-4 border-[#030A07]" />
+                  <span className="text-xs font-mono text-amber-300">{exp.period}</span>
                   <h3 className="text-lg font-bold text-white mt-1">{exp.role}</h3>
-                  <p className="text-sm text-teal-300 font-medium">{exp.company}</p>
+                  <p className="text-sm text-emerald-400 font-medium">{exp.company}</p>
                   <ul className="mt-4 space-y-2 text-sm text-slate-300">
                     {exp.highlights.map((bullet, i) => (
                       <li key={i} className="flex items-start gap-2.5">
@@ -792,28 +798,50 @@ export default function App() {
             </div>
           </div>
 
-          {/* Right Education, NDIS Certifications & Software Stack */}
+          {/* Right Education, 5 NDIS/Optum Certifications & Software Stack */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="rounded-2xl border border-emerald-800/50 bg-[#07150E] p-6">
-              <div className="flex items-center gap-2.5 text-emerald-400 font-mono text-xs uppercase tracking-wider mb-4">
-                <Award className="w-4 h-4" />
-                Certifications & Training
+            <div className="rounded-2xl border border-amber-400/30 bg-[#07150E] p-6 shadow-lg">
+              <div className="flex items-center justify-between mb-4">
+                <div className="flex items-center gap-2.5 text-amber-300 font-mono text-xs uppercase tracking-wider">
+                  <Award className="w-4 h-4" />
+                  Certifications & Training
+                </div>
+                <span className="px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-amber-400/15 text-amber-200 border border-amber-400/30">
+                  5 Verified
+                </span>
               </div>
+
               <ul className="space-y-4 text-sm">
                 <li className="border-b border-emerald-900/40 pb-3">
                   <p className="font-semibold text-white">
-                    New Worker NDIS Induction & Effective Communication Modules
+                    Supporting Safe and Enjoyable Meals
                   </p>
-                  <p className="text-xs text-emerald-300 mt-0.5">
-                    NDIS Quality and Safeguards Commission • July 2026
+                  <p className="text-xs text-amber-300/90 mt-0.5">
+                    NDIS Quality and Safeguards Commission • July 13, 2026
                   </p>
                 </li>
                 <li className="border-b border-emerald-900/40 pb-3">
                   <p className="font-semibold text-white">
-                    Quality, Safety and You — NDIS Worker Orientation
+                    Quality, Safety and You — NDIS Worker Orientation Module
                   </p>
-                  <p className="text-xs text-emerald-300 mt-0.5">
-                    NDIS Commission Certification
+                  <p className="text-xs text-amber-300/90 mt-0.5">
+                    NDIS Quality and Safeguards Commission • July 13, 2026
+                  </p>
+                </li>
+                <li className="border-b border-emerald-900/40 pb-3">
+                  <p className="font-semibold text-white">
+                    New Worker NDIS Induction Module
+                  </p>
+                  <p className="text-xs text-amber-300/90 mt-0.5">
+                    NDIS Quality and Safeguards Commission • July 13, 2026
+                  </p>
+                </li>
+                <li className="border-b border-emerald-900/40 pb-3">
+                  <p className="font-semibold text-white">
+                    Supporting Effective Communication Module
+                  </p>
+                  <p className="text-xs text-amber-300/90 mt-0.5">
+                    NDIS Quality and Safeguards Commission • July 13, 2026
                   </p>
                 </li>
                 <li>
@@ -897,7 +925,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-12">
             <div className="lg:col-span-5 space-y-6">
-              <span className="text-xs font-mono uppercase tracking-widest text-emerald-400">
+              <span className="text-xs font-mono uppercase tracking-widest text-amber-300">
                 DIRECT HIRING & CONSULTATION
               </span>
               <h2 className="text-3xl sm:text-4xl font-bold text-white">
@@ -910,9 +938,9 @@ export default function App() {
               <div className="space-y-4 pt-2">
                 <a
                   href={`mailto:${PROFILE.email}`}
-                  className="flex items-center gap-3.5 p-4 rounded-xl border border-emerald-900/50 bg-[#07160F] hover:border-emerald-600 transition"
+                  className="flex items-center gap-3.5 p-4 rounded-xl border border-emerald-900/50 bg-[#07160F] hover:border-amber-400/50 transition"
                 >
-                  <Mail className="w-5 h-5 text-emerald-400" />
+                  <Mail className="w-5 h-5 text-amber-300" />
                   <div>
                     <p className="text-xs text-slate-400">Direct Email</p>
                     <p className="text-sm font-semibold text-white">{PROFILE.email}</p>
@@ -921,9 +949,9 @@ export default function App() {
 
                 <a
                   href={`tel:${PROFILE.phoneRaw}`}
-                  className="flex items-center gap-3.5 p-4 rounded-xl border border-emerald-900/50 bg-[#07160F] hover:border-emerald-600 transition"
+                  className="flex items-center gap-3.5 p-4 rounded-xl border border-emerald-900/50 bg-[#07160F] hover:border-amber-400/50 transition"
                 >
-                  <PhoneCall className="w-5 h-5 text-emerald-400" />
+                  <PhoneCall className="w-5 h-5 text-amber-300" />
                   <div>
                     <p className="text-xs text-slate-400">Mobile / WhatsApp / Viber</p>
                     <p className="text-sm font-semibold text-white">{PROFILE.phone}</p>
@@ -958,7 +986,7 @@ export default function App() {
                       name="name"
                       required
                       placeholder="Dr. Sarah Jenkins / Hiring Manager"
-                      className="w-full rounded-xl bg-[#030A07] border border-emerald-900/70 px-4 py-3 text-sm text-white focus:border-emerald-400 focus:outline-none"
+                      className="w-full rounded-xl bg-[#030A07] border border-emerald-900/70 px-4 py-3 text-sm text-white focus:border-amber-300 focus:outline-none"
                     />
                   </div>
                   <div>
@@ -970,7 +998,7 @@ export default function App() {
                       name="email"
                       required
                       placeholder="sarah@medicalclinic.com"
-                      className="w-full rounded-xl bg-[#030A07] border border-emerald-900/70 px-4 py-3 text-sm text-white focus:border-emerald-400 focus:outline-none"
+                      className="w-full rounded-xl bg-[#030A07] border border-emerald-900/70 px-4 py-3 text-sm text-white focus:border-amber-300 focus:outline-none"
                     />
                   </div>
                 </div>
@@ -983,7 +1011,7 @@ export default function App() {
                     type="text"
                     name="subject"
                     placeholder="e.g. Prior Authorization & eClinicalWorks Billing Specialist"
-                    className="w-full rounded-xl bg-[#030A07] border border-emerald-900/70 px-4 py-3 text-sm text-white focus:border-emerald-400 focus:outline-none"
+                    className="w-full rounded-xl bg-[#030A07] border border-emerald-900/70 px-4 py-3 text-sm text-white focus:border-amber-300 focus:outline-none"
                   />
                 </div>
 
@@ -996,7 +1024,7 @@ export default function App() {
                     rows={4}
                     required
                     placeholder="Share your EHR system, shift hours, and RCM support needs..."
-                    className="w-full rounded-xl bg-[#030A07] border border-emerald-900/70 px-4 py-3 text-sm text-white focus:border-emerald-400 focus:outline-none"
+                    className="w-full rounded-xl bg-[#030A07] border border-emerald-900/70 px-4 py-3 text-sm text-white focus:border-amber-300 focus:outline-none"
                   />
                 </div>
 
@@ -1011,7 +1039,7 @@ export default function App() {
                 </button>
 
                 {formStatus === 'success' && (
-                  <p className="text-xs text-emerald-400 font-medium text-center">
+                  <p className="text-xs text-amber-300 font-medium text-center">
                     Message sent! Pamela will reply to your email shortly.
                   </p>
                 )}
@@ -1034,7 +1062,7 @@ export default function App() {
           <p>
             © {new Date().getFullYear()} {PROFILE.fullName} — Medical Virtual Assistant & US Healthcare RCM Specialist.
           </p>
-          <p className="font-mono text-emerald-400/80">
+          <p className="font-mono text-amber-300/80">
             HIPAA-Aligned Workflows • eClinicalWorks • Availity • Payspan
           </p>
         </div>
@@ -1045,11 +1073,11 @@ export default function App() {
          ========================================================= */}
       {resumeOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4">
-          <div className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl border border-emerald-700/60 bg-[#06130D] p-6 sm:p-8 shadow-2xl">
+          <div className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl border border-amber-400/40 bg-[#06130D] p-6 sm:p-8 shadow-2xl">
             <div className="flex items-start justify-between gap-4 border-b border-emerald-900/50 pb-5">
               <div>
                 <h3 className="text-2xl font-bold text-white">{PROFILE.fullName}</h3>
-                <p className="text-sm text-emerald-400 font-medium mt-0.5">
+                <p className="text-sm text-amber-300 font-medium mt-0.5">
                   Medical Virtual Assistant | Medical Billing & Prior Authorization Specialist
                 </p>
                 <p className="text-xs text-slate-400 mt-1">
@@ -1066,7 +1094,7 @@ export default function App() {
 
             <div className="mt-6 space-y-6 text-sm text-slate-300">
               <div>
-                <h4 className="text-xs font-mono uppercase tracking-wider text-emerald-400 mb-2">
+                <h4 className="text-xs font-mono uppercase tracking-wider text-amber-300 mb-2">
                   Professional Summary
                 </h4>
                 <p className="leading-relaxed">
@@ -1075,7 +1103,7 @@ export default function App() {
               </div>
 
               <div>
-                <h4 className="text-xs font-mono uppercase tracking-wider text-emerald-400 mb-3">
+                <h4 className="text-xs font-mono uppercase tracking-wider text-amber-300 mb-3">
                   Work Experience
                 </h4>
                 <div className="space-y-4">
@@ -1083,9 +1111,9 @@ export default function App() {
                     <div key={idx} className="rounded-xl bg-[#040C08] border border-emerald-900/40 p-4">
                       <div className="flex flex-wrap justify-between gap-2">
                         <span className="font-bold text-white">{item.role}</span>
-                        <span className="text-xs font-mono text-emerald-400">{item.period}</span>
+                        <span className="text-xs font-mono text-amber-300">{item.period}</span>
                       </div>
-                      <p className="text-xs text-teal-300 mb-2">{item.company}</p>
+                      <p className="text-xs text-emerald-400 mb-2">{item.company}</p>
                       <ul className="list-disc list-inside space-y-1 text-xs text-slate-300">
                         {item.highlights.map((h, i) => (
                           <li key={i}>{h}</li>
@@ -1105,10 +1133,10 @@ export default function App() {
          ========================================================= */}
       {bookingOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4">
-          <div className="relative w-full max-w-lg rounded-2xl border border-emerald-700/60 bg-[#06130D] p-6 sm:p-8 shadow-2xl">
+          <div className="relative w-full max-w-lg rounded-2xl border border-amber-400/40 bg-[#06130D] p-6 sm:p-8 shadow-2xl">
             <div className="flex items-center justify-between border-b border-emerald-900/50 pb-4">
               <div>
-                <span className="text-xs font-mono text-emerald-400">1-ON-1 CONSULTATION</span>
+                <span className="text-xs font-mono text-amber-300">1-ON-1 CONSULTATION</span>
                 <h3 className="text-xl font-bold text-white">Schedule Discovery Call</h3>
               </div>
               <button
@@ -1175,7 +1203,7 @@ export default function App() {
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm shadow-lg transition mt-2"
               >
-                <Calendar className="w-4 h-4" />
+                <Calendar className="w-4 h-4 text-amber-200" />
                 Confirm & Add to Google Calendar
                 <ArrowUpRight className="w-4 h-4" />
               </a>
